@@ -8346,6 +8346,31 @@ def lessons():
              duo(jade_bi, wine_house), "亚父玉斗 · 谪仙酒市"),
         ]),
 
+        16: ("六鱼 · 上", "上平六鱼", "上", [
+            (duo(porridge_pot, willow), "羹饭 · 柳榆",
+             duo(short_robe, long_robe), "短袖 · 长裾"),
+            (duo(blossom, grass), "鸡冠 · 凤尾",
+             duo(chrys, lotus), "芍药 · 芙蕖"),
+            (duo(sword, scroll), "三尺剑 · 五车书",
+             duo(blossom_willow, w_temple_pavilion), "梅蕊 · 山寺"),
+        ]),
+        17: ("六鱼 · 中", "上平六鱼", "中", [
+            (duo(book_window, w_herb_bath), "书箱 · 药柜",
+             duo(ox_plow, hoe_man), "耒耜 · 耰锄"),
+            (duo(cloud, hound), "采药 · 仙犬",
+             duo(snow_door, blossom), "踏雪 · 寻梅"),
+            (duo(lambda d, b: rabbit(d, b, moon=True), sun_crow), "玉兔 · 金乌",
+             duo(tortoise_shell, lambda d, b: horse(d, b)), "洛龟 · 河马"),
+        ]),
+        18: ("六鱼 · 下", "上平六鱼", "下", [
+            (duo(w_convex_concave, w_dense_sparse), "欹 · 正 · 密 · 疏",
+             duo(mountain_layers, stream_curves), "罗浮壶峤 · 水曲山纡"),
+            (duo(tiger, bear), "搏虎 · 当熊",
+             duo(brush, w_ink_paper), "吟梁父 · 赋子虚"),
+            (duo(path_flowers, w_temple_pavilion), "三径风光",
+             duo(boatman, waves), "五湖烟景"),
+        ]),
+
     }
 
 
