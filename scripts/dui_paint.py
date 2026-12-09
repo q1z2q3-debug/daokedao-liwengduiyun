@@ -8687,6 +8687,23 @@ def lessons():
              duo(w_wine_tea_named, w_wine_pot_tea_stove), "雀舌 · 羊羔"),
         ]),
 
+        83: ("十三覃 · 上", "下平十三覃", "上", [
+            (duo(palace, w_temple_pavilion), "宫阙座龛 · 水北天南",
+             duo(w_cloud_rise, w_four_sages), "蜃楼蚁郡 · 伟论高谈"),
+            (duo(w_pine_cypress, hexagram), "遴杞梓楩楠 · 得一对函三",
+             duo(w_jade_cinnabar, silk_reel), "珊瑚枕 · 玳瑁簪"),
+            (duo(w_gold_jade, seal_ribbon), "萧王待士 · 卢相欺君",
+             duo(w_scholar_monk, w_board_brush), "贾岛敲门 · 张颠濡墨"),
+        ]),
+        84: ("十三覃 · 下", "下平十三覃", "下", [
+            (duo(w_four_sages, w_plant_orange_send_plum), "闻见解谙 · 三橘双柑",
+             duo(w_child_hat_angler_coat, w_feast_fairy), "黄童白叟 · 静女奇男"),
+            (duo(w_autumn_window, mountain_layers), "秋七七径三三 · 海色山岚",
+             duo(w_birds_pair, w_dragon_long), "鸾声哕哕 · 虎视眈眈"),
+            (duo(seal_ribbon, gate), "封吏知尼父 · 关人识老聃",
+             duo(stream_curves, w_wine_pot_tea_stove), "江相止水 · 吴公贪泉"),
+        ]),
+
         81: ("十二侵 · 上", "下平十二侵", "上", [
             (duo(w_dance_tree, w_new_old), "歌啸吟曲 · 往古来今",
              duo(mountain_steep, boat_wave), "山头水面 · 远浦遥岑"),
