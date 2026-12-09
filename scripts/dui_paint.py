@@ -8687,6 +8687,31 @@ def lessons():
              duo(w_wine_tea_named, w_wine_pot_tea_stove), "雀舌 · 羊羔"),
         ]),
 
+        78: ("十一尤 · 上", "下平十一尤", "上", [
+            (duo(w_gold_jade, silk_reel), "荣辱喜忧 · 缱绻绸缪",
+             duo(girl_swing, w_duck_goose), "吴娃越女 · 野马沙鸥"),
+            (duo(w_wine_pot_tea_stove, w_stove_lamp), "茶解渴 · 酒消愁",
+             duo(eyes_brows, w_four_books), "白眼苍头 · 马迁孔子"),
+            (duo(ox_plow, angler), "莘野举耜 · 渭滨垂钩",
+             duo(hexagram, jade_bi), "龙马游河 · 神龟出洛"),
+        ]),
+        79: ("十一尤 · 中", "下平十一尤", "中", [
+            (duo(w_visit, w_temple_pavilion), "冠履舄裘 · 院小庭幽",
+             duo(mountain_steep, stream_curves), "孤嶂耸 · 大江流"),
+            (duo(blossom, w_dance_tree), "芳泽园丘 · 越唱吴讴",
+             duo(w_two_insects, w_birds_pair), "莺懒燕忙 · 蛩摧蝉退"),
+            (duo(w_qin_se, w_moon_stars), "钟子听琴 · 谪仙捉月",
+             duo(mountain_layers, boat_wave), "山寂寂 · 水悠悠"),
+        ]),
+        80: ("十一尤 · 下", "下平十一尤", "下", [
+            (duo(w_fish_egret, high_tower), "鱼鸟鹡鸠 · 翠馆红楼",
+             duo(w_four_sages, w_autumn_window), "七贤三友 · 爱日悲秋"),
+            (duo(w_two_insects, ox_plow), "虎类狗 · 蚁如牛",
+             duo(seal_ribbon, w_feast_fairy), "列辟诸侯 · 陈唱隋歌"),
+            (duo(high_tower, w_birds_pair), "麒麟阁 · 鹦鹉洲",
+             duo(horse_rear, ox_plow), "猎士马蹄 · 牧童牛背"),
+        ]),
+
         76: ("十蒸 · 上", "下平十蒸", "上", [
             (duo(w_lotus_willow, w_nets), "苹蓼莆菱 · 雁弋鱼罾",
              duo(w_thread_hemp, silk_reel), "齐纨鲁绮 · 蜀绵吴绫"),
