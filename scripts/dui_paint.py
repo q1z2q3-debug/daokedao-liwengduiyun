@@ -8607,9 +8607,34 @@ def lessons():
             (duo(w_ink_paper, army_camp), "临仿 · 讨逆平蛮",
              duo(armor, bun_mist), "忠肝义胆 · 雾鬓云鬟"),
             (duo(stele, mountain_steep), "埋笔冢 · 烂柯山",
-             duo(w_dragon_long, geese_flock), "龙潜得跃 · 鸟倦知还"),
+             duo(w_dragon_long, goose_flock), "龙潜得跃 · 鸟倦知还"),
             (duo(w_birds_pair, qi_bamboo), "鹦鹉绿 · 鹧鸪斑",
              duo(boat_wave, w_snow_thaw), "赤壁夜游 · 蓝关雪拥"),
+        ]),
+
+        50: ("二箫 · 上", "下平二箫", "上", [
+            (duo(qin_se, sheng), "琴 · 管",
+             duo(autumn_sun, spring_thunder), "秋声 · 春色"),
+            (duo(star_north, bow), "斗柄 · 弓腰",
+             duo(w_drunk_sober, w_flute_jia), "醉客 · 玉箫"),
+            (duo(blossom_willow, w_frost_waves), "落花懒扫 · 残叶难烧",
+             duo(angler, boat_wave), "渭水投竿 · 江潮万弩"),
+        ]),
+        51: ("二箫 · 中", "下平二箫", "中", [
+            (duo(w_dawn_dusk, w_cloud_rise), "夕 · 朝 · 露地云霄",
+             duo(jiaying_ding, w_qin_se), "商彝周鼎 · 殷濩虞韶"),
+            (duo(lips, girl_swing), "樊素口 · 小蛮腰",
+             duo(cart, horse_rear), "朝天车 · 出塞马"),
+            (duo(boat_wave, traveler), "幽兰泛舸 · 芳草联镳",
+             duo(autumn_fu, banana_shade), "秋吟蟋蟀 · 雪夜画蕉"),
+        ]),
+        52: ("二箫 · 下", "下平二箫", "下", [
+            (duo(hoe_man, book_window), "耕 · 读",
+             duo(ox_plow, hut_fence), "牧 · 樵"),
+            (duo(lotus_fish, deer_marsh), "鱼潜藻 · 鹿藏蕉",
+             duo(w_qin_se, w_flute_jia), "湘灵鼓瑟 · 嬴女吹箫"),
+            (duo(w_snow_bamboo, bridge), "雪点寒梅 · 柳覆平桥",
+             duo(moon_water, incense_burner), "月牖 · 篆烟"),
         ]),
 
         44: ("十五删 · 上", "上平十五删", "上", [
