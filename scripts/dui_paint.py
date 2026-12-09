@@ -8297,6 +8297,30 @@ def lessons():
             (duo(brush, w_ink_paper), "五色笔 · 泼墨",
              duo(lambda d, b: horse(d, b), scroll), "韩干画 · 李陵诗"),
         ]),
+        10: ("四支 · 中", "上平四支", "中", [
+            (duo(lambda d, b: tea_wine(d, b, wine=True), flowers), "沽酒价 · 国色",
+             duo(sword, qin), "剑客 · 琴师"),
+            (duo(lambda d, b: w_sunset_cloud(d, b), rain), "晚霞 · 春雨",
+             duo(willow, flowers), "柳堤 · 花寺"),
+            (duo(cloud, palace), "紫盖 · 黄旗",
+             duo(lambda d, b: horse(d, b, True), gate), "青袍 · 白马"),
+        ]),
+        11: ("四支 · 下", "上平四支", "下", [
+            (duo(brush, scroll), "箴 · 赞",
+             duo(lambda d, b: tea_wine(d, b, wine=True), inkstone), "缶 · 卮"),
+            (duo(lambda d, b: w_goose_firefly(d, b), silk_reel), "萤炤 · 蚕丝",
+             duo(blossom, willow), "瑞草 · 灵芝"),
+            (duo(temple_gate, mountain_steep), "禹庙 · 尧阶",
+             duo(bamboo, blossom), "湘竹 · 海棠"),
+        ]),
+        12: ("四支 · 末", "上平四支", "末", [
+            (duo(grass, flowers), "野葛 · 山栀",
+             duo(crane, pine), "仙风 · 道骨"),
+            (duo(sword, stone_chime), "专诸剑 · 博浪椎",
+             duo(scroll, bridge), "经纬 · 干支"),
+            (duo(palace, lambda d, b: w_temple_pavilion(d, b)), "金屋 · 玉楼",
+             duo(brush, bamboo), "题柱笔 · 负囊词"),
+        ]),
     }
 
 
