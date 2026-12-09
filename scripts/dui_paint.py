@@ -8537,6 +8537,23 @@ def lessons():
              duo(phoenix, tiger), "凤为禽长 · 虎为兽尊"),
         ]),
 
+        39: ("十三元 · 上", "上平十三元", "上", [
+            (duo(willow, peach_branch), "柳岸 · 桃源",
+             duo(songbird, bird), "莺朋 · 燕友"),
+            (duo(fish_jump, crane), "鱼跃沼 · 鹤乘轩",
+             duo(dust_pot, snow_door), "范甑 · 袁门"),
+            (duo(boatman, blossom_willow), "芳草渡 · 杏花村",
+             duo(scroll, chu_guan), "王通献策 · 老子出关"),
+        ]),
+        40: ("十三元 · 中", "上平十三元", "中", [
+            (duo(w_herb_bath, blossom_willow), "药圃 · 花村",
+             duo(high_tower, deep_pavilion), "高楼 · 邃阁"),
+            (duo(leopard, ape), "赤豹 · 玄猿",
+             duo(qin_se, sheng), "鼓瑟 · 吹埙"),
+            (duo(blossom, spring_grass), "早梅 · 芳草",
+             duo(cliff_moon, golden_valley), "黄岗绝壁 · 金谷芳园"),
+        ]),
+
     }
 
 
