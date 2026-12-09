@@ -969,7 +969,7 @@ def lesson_page(d, svg):
 
 </div>
 
-<footer><span>{BOOK} · 第{no:03d}课</span><span>一韵三段 · 一段一课 · 儿童版与家长版对读</span></footer>
+<footer><span>{BOOK} · 第{no:03d}课</span><span>一段一课 · 儿童版与家长版对读</span></footer>
 </div>
 {JS}
 </body></html>
@@ -1059,7 +1059,7 @@ def index_page(lessons):
                         desc="三十韵九十课：一段一课，拼音声调线谱、对仗拆解、韵部与平仄。")}
 <body><div class="page">
 <div class="top"><span>{BOOK}</span><span>三十韵 · 九十课</span></div>
-<h1>声 律 启 蒙</h1>
+<h1>笠 翁 对 韵</h1>
 <div class="sub">润 泽 说 · 道 可 道 · 蒙 学 读 本</div>
 
 <style>
@@ -1074,7 +1074,7 @@ def index_page(lessons):
 </style>
 
 <div class="lead">
-<p>《笠翁对韵》与《声律启蒙》同工：李渔按平水韵三十韵，每韵三段，从一字对「天对地」起，到十一字对，把天文、地理、草木、鸟兽、器物、人事都对过去，用典比《声律启蒙》更密。</p>
+<p>《笠翁对韵》与《声律启蒙》同工：李渔按平水韵三十韵，每韵二至四段（通行本共九十段），从一字对「天对地」起，到十一字对，把天文、地理、草木、鸟兽、器物、人事都对过去，用典比《声律启蒙》更密。</p>
 <p>本卷一段一课，共九十课。每课三层：一张拼音声调线谱（五条横线是五度高低，红线是字调走向），读、念、写共用一条视线；儿童版只做「听见成双」；家长版拆对法、讲韵部平仄、点三个词、答四问。</p>
 </div>
 
@@ -1095,7 +1095,7 @@ def index_page(lessons):
 </table>
 
 {apk_block()}
-<footer><span>{BOOK}</span><span>三十韵九十课 · 一韵三段，一段一课</span></footer>
+<footer><span>{BOOK}</span><span>三十韵九十课 · 一韵二至四段，一段一课</span></footer>
 </div>
 </body></html>
 """

@@ -1,11 +1,12 @@
 # 润泽说 道可道之笠翁对韵
 
-上卷四十五课、下平一先四段、二箫三段、三肴三段、四豪三段（046–058）已上线，全卷九十课在写。
+全卷九十课（001–090）已上线，安卓安装包 v0.29.1 已随卷发行。
 
 蒙学读本：清·李渔《笠翁对韵》，三十韵，按通行本实有段数排课（二至四段不等），一段一课，全卷九十课。
 
 - 在线阅读：https://q1z2q3-debug.github.io/daokedao-liwengduiyun/
 - 课次表：https://q1z2q3-debug.github.io/daokedao-liwengduiyun/课次表.html
+- 安卓安装包：https://q1z2q3-debug.github.io/daokedao-liwengduiyun/dl/daokedao-liwengduiyun-v0.29.1.apk
 
 ## 体例
 
