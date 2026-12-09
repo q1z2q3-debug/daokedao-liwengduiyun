@@ -8687,6 +8687,39 @@ def lessons():
              duo(w_wine_tea_named, w_wine_pot_tea_stove), "雀舌 · 羊羔"),
         ]),
 
+        63: ("六麻 · 上", "下平六麻", "上", [
+            (duo(stream_curves, w_wine_tea_named), "清浊 · 美嘉",
+             duo(w_willow_bloom, gate), "花须柳眼 · 屋角檐牙"),
+            (duo(hut_tower, boat_wave), "志和宅 · 博望槎",
+             duo(w_stove_lamp, w_jade_cinnabar), "乾炉白雪 · 坤鼎丹砂"),
+            (duo(w_ice_moon, armor), "沙场月 · 野戍笳",
+             duo(w_temple_tower, w_wind_water), "僧舍钟声 · 道家锡影"),
+        ]),
+        64: ("六麻 · 中", "下平六麻", "中", [
+            (duo(w_cloud_rise, w_ant_bees), "雷电雾霞 · 蚁阵蜂衙",
+             duo(w_plant_orange_send_plum, w_wine_pot_tea_stove), "寄梅怀橘 · 酿酒烹茶"),
+            (duo(w_herb_bath, w_willow_bloom), "宜男益母 · 杨柳蒹葭",
+             duo(cart, w_bili_pipa), "班姬辞辇 · 蔡琰胡笳"),
+            (duo(w_dance_tree, hut_tower), "舞榭歌楼 · 竹篱茅舍",
+             duo(w_autumn_window, w_cane_zheng), "珊枕塞外 · 银筝天涯"),
+        ]),
+        65: ("六麻 · 下", "下平六麻", "下", [
+            (duo(w_moon_stars, w_four_sages), "圆缺正斜 · 笑语咨嗟",
+             duo(w_walk_sit, w_frost_waves), "沈腰潘鬓 · 孟笋卢茶"),
+            (duo(w_bird_fish, palace), "百舌两头蛇 · 帝里仙家",
+             duo(w_four_sages, w_four_books), "尧仁率土 · 舜德流沙"),
+            (duo(w_bridge_shoot_melon, w_ink_paper), "桥上纳履 · 壁间笼纱",
+             duo(mountain_steep, stream_curves), "远塞风沙 · 长沙烟浪"),
+        ]),
+        66: ("六麻 · 末", "下平六麻", "末", [
+            (duo(w_dense_sparse, w_geese_eagle), "疏密朴华 · 义鹘慈鸦",
+             duo(goose_flock, w_thread_hemp), "鹤群雁阵 · 白苎黄麻"),
+            (duo(w_scholar_monk, w_lane_road_song), "读三到吟八叉 · 肃静喧哗",
+             duo(w_chess_paint, w_bridge_shoot_melon), "围棋把钓 · 沉李浮瓜"),
+            (duo(w_feast_fairy, w_stove_lamp), "煮石 · 蒸沙",
+             duo(w_wine_tea_named, w_wine_pot_tea_stove), "党尉美酒 · 陶生团茶"),
+        ]),
+
         59: ("五歌 · 上", "下平五歌", "上", [
             (duo(w_high_low, w_dense_sparse), "微巨 · 少多",
              duo(w_ant_bees, hat_robe), "蜂媒蝶使 · 雨笠烟蓑"),
