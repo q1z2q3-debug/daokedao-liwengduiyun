@@ -8687,6 +8687,23 @@ def lessons():
              duo(w_wine_tea_named, w_wine_pot_tea_stove), "雀舌 · 羊羔"),
         ]),
 
+        81: ("十二侵 · 上", "下平十二侵", "上", [
+            (duo(w_dance_tree, w_new_old), "歌啸吟曲 · 往古来今",
+             duo(mountain_steep, boat_wave), "山头水面 · 远浦遥岑"),
+            (duo(w_stove_lamp, w_ice_moon), "勤三上 · 惜寸阴",
+             duo(jade_bi, w_gold_jade), "卞和献玉 · 杨震四知"),
+            (duo(blossom, w_temple_tower), "青皇催芳草 · 白帝急暮砧",
+             duo(w_board_brush, silk_reel), "绣虎雕龙 · 描鸾刺凤"),
+        ]),
+        82: ("十二侵 · 下", "下平十二侵", "下", [
+            (duo(mountain_steep, w_snow_thaw), "登眺涉临 · 瑞雪甘霖",
+             duo(w_feast_fairy, w_visit), "主欢民乐 · 交浅言深"),
+            (duo(gate, w_four_sages), "耻三战 · 乐七擒",
+             duo(w_qin_se, cart), "顾曲知音 · 大车槛槛"),
+            (duo(w_qin_sword, stream_curves), "紫电青虹 · 高山流水",
+             duo(w_ink_paper, w_snow_thaw), "屈子泽畔 · 王郎雪访"),
+        ]),
+
         78: ("十一尤 · 上", "下平十一尤", "上", [
             (duo(w_gold_jade, silk_reel), "荣辱喜忧 · 缱绻绸缪",
              duo(girl_swing, w_duck_goose), "吴娃越女 · 野马沙鸥"),
