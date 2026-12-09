@@ -8404,6 +8404,31 @@ def lessons():
              duo(sheep, lambda d, b: horse(d, b)), "羝乳 · 马角"),
         ]),
 
+        23: ("八齐 · 上", "上平八齐", "上", [
+            (duo(phoenix, lambda d, b: w_dog_cow(d, b)), "鸾凤 · 犬鸡",
+             duo(mountain_steep, waves), "塞北 · 关西"),
+            (duo(grass_root, peach_branch), "长生 · 益智",
+             duo(scroll, jade_gui), "竹策 · 桐圭"),
+            (duo(rabbit, lambda d, b: birds_far(d, b, "bird", 2, 0.3)), "狡兔三穴 · 鹪鹩一枝",
+             duo(traveler, willow), "甪里策杖 · 於陵辟纑"),
+        ]),
+        24: ("八齐 · 中", "上平八齐", "中", [
+            (duo(bird, hound), "鸣 · 吠",
+             duo(lambda d, b: birds_far(d, b, "bird", 2, 0.25), lambda d, b: birds_far(d, b, "bird", 1, 0.7)), "燕语 · 莺啼"),
+            (duo(coral, jade_bi), "珊瑚 · 玛瑙",
+             duo(w_jade_cinnabar, ice_floes), "琥珀 · 玻璃"),
+            (duo(water_clock, lamp), "测蠡 · 燃犀",
+             duo(shade_locust, blossom), "榆槐作荫 · 桃李成蹊"),
+        ]),
+        25: ("八齐 · 下", "上平八齐", "下", [
+            (duo(ge, armor), "越赵 · 楚齐",
+             duo(willow, peach_branch), "柳岸 · 桃蹊"),
+            (duo(bamboo_window, red_door), "纱窗 · 绣户",
+             duo(axe_robe, moon_water), "修月斧 · 上天梯"),
+            (duo(bow, deer), "射虎 · 存麑",
+             duo(lambda d, b: horse(d, b), child_loose), "细柳按辔 · 临泾止啼"),
+        ]),
+
     }
 
 
