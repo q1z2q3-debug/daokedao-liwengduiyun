@@ -8554,6 +8554,48 @@ def lessons():
              duo(cliff_moon, golden_valley), "黄岗绝壁 · 金谷芳园"),
         ]),
 
+        41: ("十四寒 · 上", "上平十四寒", "上", [
+            (duo(tiger, dragon), "虎踞 · 龙蟠",
+             duo(boatman, cart), "龙舟 · 凤辇"),
+            (duo(crane, phoenix), "白鹤 · 青鸾",
+             duo(lotus_fish, egret_shore), "鱼游荷叶沼 · 鹭立蓼花滩"),
+            (duo(lambda d, b: tea_wine(d, b, wine=True), sword_sabre), "阮貂 · 冯铗",
+             duo(pillow_dream, bamboo), "梦松 · 画竹"),
+        ]),
+        42: ("十四寒 · 中", "上平十四寒", "中", [
+            (duo(padded_jacket, pillow_dream), "寒毡 · 暖席",
+             duo(tea_wine, porridge_pot), "夜饮 · 晨餐"),
+            (duo(seal_ribbon, hat), "叔子带 · 仲由冠",
+             duo(gate, w_temple_tower), "郏鄏 · 邯郸"),
+            (duo(w_sorghum_melon, willow), "嘉禾 · 衰柳",
+             duo(yuanliang_zhai, zhongni_tan), "元亮宅 · 仲尼坛"),
+        ]),
+        43: ("十四寒 · 下", "上平十四寒", "下", [
+            (duo(zhu_lian, hua_dong), "朱帘 · 画栋",
+             duo(w_bili_pipa, w_temple_pavilion), "彩槛 · 雕栏"),
+            (duo(crowd_door, seal_ribbon), "百辟 · 千官",
+             duo(phoenix, qilin_s), "怀仁足足 · 抱义般般"),
+            (duo(lambda d, b: horse(d, b), lambda d, b: hen_pig(d, b)), "市骨 · 思肝",
+             duo(boatman, cart), "双仙同舟 · 连璧同车"),
+        ]),
+
+        44: ("十五删 · 上", "上平十五删", "上", [
+            (duo(soft_grass, thorn_weed), "露草 · 霜菅",
+             duo(jade_bi, gold_ring), "奉璧 · 探镮"),
+            (duo(mountain_layers, stream), "山垒垒 · 水潺潺",
+             duo(scroll, bamboo_book), "公旦制礼 · 仲尼删诗"),
+            (duo(traveler, chu_guan), "灞水驴困 · 函关鸡鸣",
+             duo(mountain_steep, leopard_mist), "苍鸿辞塞 · 玄豹隐山"),
+        ]),
+        45: ("十五删 · 下", "上平十五删", "下", [
+            (duo(bun_mist, coil_mist), "雾髻 · 烟鬟",
+             duo(songbird, crow), "莺啼 · 鹊噪"),
+            (duo(crane, two_ducks), "独鹤 · 双鹇",
+             duo(ox_gorge, horse_mount), "黄牛峡 · 金马山"),
+            (duo(w_jade_cinnabar, dragon_pearl), "昆山玉 · 合浦珠",
+             duo(patched_child, powder_rouge), "老莱斑衣 · 倾城红妆"),
+        ]),
+
     }
 
 
