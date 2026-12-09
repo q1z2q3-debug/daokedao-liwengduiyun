@@ -8687,6 +8687,31 @@ def lessons():
              duo(w_wine_tea_named, w_wine_pot_tea_stove), "雀舌 · 羊羔"),
         ]),
 
+        88: ("十五咸 · 上", "下平十五咸", "上", [
+            (duo(w_pine_cypress, seal_ribbon), "栽植剃芟 · 二伯三监",
+             duo(w_four_sages, w_four_books), "朝臣国老 · 职事官衔"),
+            (duo(w_deer_camel, w_books_wine), "鹿麌麌兔毚毚 · 启牍开缄",
+             duo(willow, w_birds_pair), "绿杨莺声 · 红杏燕语"),
+            (duo(w_wine_pot_tea_stove, pillow_dream), "白酒娱陶令 · 黄粱度吕岩",
+             duo(w_stove_lamp, w_snow_thaw), "九夏炎飙 · 三冬寒冽"),
+        ]),
+        89: ("十五咸 · 中", "下平十五咸", "中", [
+            (duo(w_wutong_apricot, w_qin_se), "梧杞柏杉 · 夏濩韶咸",
+             duo(stream_curves, gate), "涧瀍溱洧 · 巩洛崤函"),
+            (duo(w_ink_paper, mountain_steep), "藏书洞 · 避诏岩",
+             duo(w_four_sages, seal_ribbon), "羞献媚 · 嫉工谗"),
+            (duo(w_qin_sword, white_general), "少伯霸越 · 浑瑊佐唐",
+             duo(w_feast_fairy, w_bili_pipa), "羯鼓三挝 · 琵琶一曲"),
+        ]),
+        90: ("十五咸 · 下", "下平十五咸", "下", [
+            (duo(w_child_hat_angler_coat, boat_wave), "袍笏履衫 · 匹马孤帆",
+             duo(w_board_brush, w_gold_jade), "琢磨雕镂 · 刻划镌镵"),
+            (duo(w_moon_stars, w_stove_lamp), "星北拱 · 日西衔",
+             duo(blossom, stream_curves), "江边桂若 · 海外都咸"),
+            (duo(w_qin_sword, w_ink_paper), "游刃有余 · 咄咄空函",
+             duo(phoenix, w_temple_pavilion), "彩凤九奏 · 金人三缄"),
+        ]),
+
         85: ("十四盐 · 上", "下平十四盐", "上", [
             (duo(w_deep_shallow, w_high_low), "宽猛冷炎 · 清直尊严",
              duo(w_cloud_rise, crane), "云头雨脚 · 鹤发龙髯"),
