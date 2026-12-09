@@ -8241,13 +8241,29 @@ def lessons():
             (duo(stars_east, bow), "星似箭 · 月如弓",
              duo(traveler, lambda d, b: horse(d, b)), "驿旅客 · 马行踪"),
         ]),
-        3: ("一东 · 下", "上平一东", "下", [
-            (duo(mountain_steep, waves), "山 · 海",
-             duo(palace, flowers), "四岳三公 · 宫花"),
-            (duo(lambda d, b: birds_far(d, b, "goose", 5, 0.3), palace), "塞雁 · 清暑殿",
-             duo(moon_tower, lambda d, b: w_red_purple(d, b)), "广寒宫 · 题红"),
-            (duo(butterfly, bear), "梦蝶 · 飞熊",
-             duo(crane, phoenix), "鹤舞 · 凤翔"),
+        4: ("二冬 · 上", "上平二冬", "上", [
+            (duo(lambda d, b: sun(d, b, "rise"), lambda d, b: sun(d, b, "noon")), "晨 · 午",
+             duo(fan, snow_door), "夏 · 冬"),
+            (duo(pine, lambda d, b: pine(d, b)), "古柏 · 苍松",
+             duo(boatman, hoe_man), "垂钓客 · 荷锄翁"),
+            (duo(crane, dragon), "仙鹤 · 神龙",
+             duo(lambda d, b: tower(d, b, "楼"), lambda d, b: w_temple_pavilion(d, b)), "花萼楼 · 沉香亭"),
+        ]),
+        5: ("二冬 · 中", "上平二冬", "中", [
+            (duo(drum, bell), "暮鼓 · 晨钟",
+             duo(cloud, mountain_steep), "烟锁 · 云封"),
+            (duo(lotus, qin), "金菡萏 · 绿绮",
+             duo(sword, lambda d, b: tea_wine(d, b, wine=True)), "青锋 · 早汤"),
+            (duo(lambda d, b: dragon_pearl(d, b), butterfly), "金钱化蝶",
+             duo(mountain_steep, birds_far), "巫峡 · 岱宗"),
+        ]),
+        6: ("二冬 · 下", "上平二冬", "下", [
+            (duo(flowers, grass), "花灼灼 · 草茸茸",
+             duo(butterfly, bee), "浪蝶 · 狂蜂"),
+            (duo(bamboo, pine), "君子竹 · 大夫松",
+             duo(traveler, bridge), "边关过客"),
+            (duo(gate, mountain_steep), "内苑 · 边关",
+             duo(drum, sword), "灭项 · 殛凶"),
         ]),
     }
 
