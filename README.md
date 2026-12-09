@@ -1,6 +1,8 @@
 # 润泽说 道可道之笠翁对韵
 
-蒙学读本：清·李渔《笠翁对韵》，三十韵、每韵三段，一段一课，全卷九十课。
+上平九佳（001–029 课）已上线，全卷九十课在写。
+
+蒙学读本：清·李渔《笠翁对韵》，三十韵，按通行本实有段数排课（二至四段不等），一段一课，全卷九十课。
 
 - 在线阅读：https://q1z2q3-debug.github.io/daokedao-liwengduiyun/
 - 课次表：https://q1z2q3-debug.github.io/daokedao-liwengduiyun/课次表.html

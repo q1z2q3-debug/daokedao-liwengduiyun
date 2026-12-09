@@ -8429,6 +8429,39 @@ def lessons():
              duo(lambda d, b: horse(d, b), child_loose), "细柳按辔 · 临泾止啼"),
         ]),
 
+        26: ("九佳 · 上", "上平九佳", "上", [
+            (duo(red_door, gate), "门 · 户",
+             duo(road_end, alley), "陌 · 街"),
+            (duo(two_pheasants, fan), "斗鸡 · 挥麈",
+             duo(bun_mist, swallow_pin), "凤髻 · 鸾钗"),
+            (duo(mountain_steep, boatman), "楚岫 · 秦淮",
+             duo(ding, qin), "石鼎 · 银筝"),
+        ]),
+        27: ("九佳 · 中", "上平九佳", "中", [
+            (duo(hat_robe, straw_sandal), "冠 · 履",
+             duo(straw_sandal, hemp_shoe), "袜 · 鞋"),
+            (duo(stele, flag), "海角 · 天涯",
+             duo(drum, army_camp), "鸡人 · 虎旅"),
+            (duo(w_temple_tower, w_temple_pavilion), "东阁 · 小斋",
+             duo(w_book_case_stove, bamboo_book), "越绝 · 齐谐"),
+        ]),
+        28: ("九佳 · 下", "上平九佳", "下", [
+            (duo(w_water_curtain_moon, w_temple_pavilion), "水榭 · 山斋",
+             duo(peach_branch, lotus), "冰桃 · 雪藕"),
+            (duo(water_clock, bell), "漏箭 · 更牌",
+             duo(guan_robe, ivory_comb), "翠袖 · 荆钗"),
+            (duo(bamboo, moon_water), "竹径风声 · 花溪月影",
+             duo(scroll, hoe_man), "携囊贮句 · 荷锸沉酣"),
+        ]),
+        29: ("九佳 · 末", "上平九佳", "末", [
+            (duo(olive_grape, pine), "杞梓 · 桧楷",
+             duo(waves, mountain_steep), "水泊 · 山崖"),
+            (duo(rolled_sleeve, guan_robe), "舞裙 · 歌袖",
+             duo(stele, jade_gui), "玉陛 · 瑶阶"),
+            (duo(halberd_sun, tiger), "虎兕 · 狼豺",
+             duo(w_book_case_stove, boatman), "马融帐 · 羊侃水斋"),
+        ]),
+
     }
 
 
