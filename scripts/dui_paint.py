@@ -8687,6 +8687,39 @@ def lessons():
              duo(w_wine_tea_named, w_wine_pot_tea_stove), "雀舌 · 羊羔"),
         ]),
 
+        59: ("五歌 · 上", "下平五歌", "上", [
+            (duo(w_high_low, w_dense_sparse), "微巨 · 少多",
+             duo(w_ant_bees, hat_robe), "蜂媒蝶使 · 雨笠烟蓑"),
+            (duo(eyes_brows, lips), "眉扫 · 面酡",
+             duo(w_thread_hemp, silk_reel), "夏葛 · 春罗"),
+            (duo(white_general, w_books_wine), "李靖 · 萧何",
+             duo(w_ice_moon, silk_reel), "窃药 · 投梭"),
+        ]),
+        60: ("五歌 · 中", "下平五歌", "中", [
+            (duo(w_four_sages, w_deep_shallow), "慈善 · 虐苛",
+             duo(w_cloud_rise, w_dance_tree), "缥缈 · 婆娑"),
+            (duo(w_bend_willow, w_willow_bloom), "长杨细柳 · 嫩蕊寒莎",
+             duo(horse_rear, halberd_sun), "追风马 · 挽日戈"),
+            (duo(phoenix, w_duck_goose), "紫诏丹凤 · 黄庭白鹅",
+             duo(w_snow_thaw, w_frost_waves), "柳絮雪 · 银河瀑"),
+        ]),
+        61: ("五歌 · 下", "下平五歌", "下", [
+            (duo(w_pine_cypress, lotus_fish), "松竹 · 荇荷",
+             duo(w_snow_bamboo, moon_water), "薜荔藤萝 · 梯云步月"),
+            (duo(w_lane_road_song, angler), "樵唱 · 渔歌",
+             duo(jiaying_ding, w_duck_goose), "升鼎雉 · 听经鹅"),
+            (duo(scroll, hut_tower), "北海 · 东坡",
+             duo(palace, w_lotus_willow), "华清瓦 · 太液波"),
+        ]),
+        62: ("五歌 · 末", "下平五歌", "末", [
+            (duo(w_nets, w_four_books), "笼槛 · 及第",
+             duo(w_jade_cinnabar, w_mount_river), "冰清玉润 · 地利人和"),
+            (duo(white_general, w_duck_goose), "韩擒虎 · 荣驾鹅",
+             duo(w_frost_waves, moon_water), "青女 · 素娥"),
+            (duo(w_board_brush, silk_reel), "朱泚笏 · 谢鲲梭",
+             duo(w_child_hat_angler_coat, w_courier_boat), "牧笛 · 渔蓑"),
+        ]),
+
         44: ("十五删 · 上", "上平十五删", "上", [
             (duo(soft_grass, thorn_weed), "露草 · 霜菅",
              duo(jade_bi, gold_ring), "奉璧 · 探镮"),
