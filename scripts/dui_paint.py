@@ -8662,6 +8662,31 @@ def lessons():
              duo(cricket, w_visit), "蛩响阶前 · 鸡声窗外"),
         ]),
 
+        56: ("四豪 · 上", "下平四豪", "上", [
+            (duo(warbler_reeds, butterfly_pairs), "莺簧 · 蝶板",
+             duo(w_sorghum_melon, blossom), "麦浪 · 桃涛"),
+            (duo(horse_rear, phoenix), "骐骥足 · 凤凰毛",
+             duo(bamboo_book, brush), "蠹简 · 兔毫"),
+            (duo(w_sorghum_melon, olive_grape), "薏苡 · 葡萄",
+             duo(debate_pair, stream_curves), "悬河之口 · 倒峡之词"),
+        ]),
+        57: ("四豪 · 中", "下平四豪", "中", [
+            (duo(peach_branch, blossom), "梅杏 · 李桃",
+             duo(flag, pine_bamboo), "棫朴 · 旌旄"),
+            (duo(w_wine_tea_named, scroll), "酒仙 · 诗史",
+             duo(guest_bed, sword_sabre), "悬一榻 · 梦三刀"),
+            (duo(palace, moon_water), "玉堂花烛 · 金殿月轮",
+             duo(crane, ape), "孤山看鹤 · 蜀道闻猿"),
+        ]),
+        58: ("四豪 · 下", "下平四豪", "下", [
+            (duo(palace, gate), "台省 · 署曹",
+             duo(pavilion_farewell, pup_lamb), "分袂 · 同胞"),
+            (duo(w_qin_sword), "鸣琴 · 击剑",
+             duo(cart, boat_wave), "返辙 · 回艚"),
+            (duo(ivory_chopsticks, sword_sabre), "良借箸 · 操提刀",
+             duo(w_wine_tea_named, w_wine_pot_tea_stove), "雀舌 · 羊羔"),
+        ]),
+
         44: ("十五删 · 上", "上平十五删", "上", [
             (duo(soft_grass, thorn_weed), "露草 · 霜菅",
              duo(jade_bi, gold_ring), "奉璧 · 探镮"),
