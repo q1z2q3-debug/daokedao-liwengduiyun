@@ -8687,6 +8687,31 @@ def lessons():
              duo(w_wine_tea_named, w_wine_pot_tea_stove), "雀舌 · 羊羔"),
         ]),
 
+        71: ("八庚 · 上", "下平八庚", "上", [
+            (duo(palace, high_tower), "形貌色声 · 夏邑周京",
+             duo(w_cloud_rise, stone_chime), "江云涧树 · 玉磬银筝"),
+            (duo(w_four_sages, w_birds_pair), "人老老我卿卿 · 晓燕春莺",
+             duo(w_stove_lamp, w_snow_thaw), "玄霜玉杵 · 白露金茎"),
+            (duo(w_flute_jia, sheng), "君山弄笛 · 缑岭吹笙",
+             duo(white_general, w_four_books), "汉高用将 · 赵括知兵"),
+        ]),
+        72: ("八庚 · 中", "下平八庚", "中", [
+            (duo(w_cloud_rise, moon_water), "功业性情 · 月上云行",
+             duo(w_dragon_long, horse_rear), "乘龙附骥 · 阆苑蓬瀛"),
+            (duo(w_history_brush, w_scholar_monk), "春秋笔 · 月旦评",
+             duo(w_gold_jade, jade_bi), "隋珠和璧 · 光照连城"),
+            (duo(armor, w_qin_se), "三箭唐将 · 一琴一鹤",
+             duo(w_visit, w_feast_fairy), "汉帝求贤 · 宋廷优老"),
+        ]),
+        73: ("八庚 · 下", "下平八庚", "下", [
+            (duo(w_dawn_dusk, w_snow_thaw), "昏旦晦明 · 久雨新晴",
+             duo(w_lotus_willow, w_pine_cypress), "蓼湾花港 · 竹友梅兄"),
+            (duo(w_scholar_monk, w_lane_road_song), "黄石叟丹丘生 · 犬吠鸡鸣",
+             duo(mountain_layers, moon_water), "暮山云外 · 新水月中"),
+            (duo(pillow_dream, ox_plow), "半榻午梦 · 一犁春耕",
+             duo(seal_ribbon, w_history_brush), "王旦作相 · 刘蕡不第"),
+        ]),
+
         67: ("七阳 · 上", "下平七阳", "上", [
             (duo(high_tower, lotus_fish), "台阁 · 沼塘",
              duo(traveler, w_scholar_monk), "游人 · 隐士"),
