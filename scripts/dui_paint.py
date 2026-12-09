@@ -8687,6 +8687,31 @@ def lessons():
              duo(w_wine_tea_named, w_wine_pot_tea_stove), "雀舌 · 羊羔"),
         ]),
 
+        85: ("十四盐 · 上", "下平十四盐", "上", [
+            (duo(w_deep_shallow, w_high_low), "宽猛冷炎 · 清直尊严",
+             duo(w_cloud_rise, crane), "云头雨脚 · 鹤发龙髯"),
+            (duo(w_temple_pavilion, seal_ribbon), "风台谏 · 肃堂廉",
+             duo(boat_wave, willow), "范蠡归湖 · 陶潜隐径"),
+            (duo(w_qin_sword, hexagram), "一剑佩印 · 百钱垂帘",
+             duo(w_wine_pot_tea_stove, blossom), "浊酒停杯 · 好花傍座"),
+        ]),
+        86: ("十四盐 · 中", "下平十四盐", "中", [
+            (duo(w_wind_water, w_ice_moon), "连断减添 · 淡泊安恬",
+             duo(mountain_steep, w_deep_shallow), "回头极目 · 水底山尖"),
+            (duo(w_dance_tree, hexagram), "腰袅袅手纤纤 · 凤卜鸾占",
+             duo(ox_plow, w_stove_lamp), "开田种粟 · 煮海成盐"),
+            (duo(gate, w_feast_fairy), "张公九世 · 范公千人",
+             duo(w_flute_jia, high_tower), "箫弄凤来 · 鼎成龙去"),
+        ]),
+        87: ("十四盐 · 下", "下平十四盐", "下", [
+            (duo(w_four_sages, w_visit), "人对己 · 爱对嫌",
+             duo(eyes_brows, w_four_books), "举止观瞻 · 四知三语"),
+            (duo(w_ink_paper, w_temple_pavilion), "勤雪案 · 课风檐",
+             duo(w_books_wine, silk_reel), "漏箭书笺 · 獭祭香奁"),
+            (duo(w_board_brush, w_birds_pair), "题诗更一字 · 来燕卷帘",
+             duo(w_history_brush, w_ink_paper), "诗史杜甫 · 笔索江淹"),
+        ]),
+
         83: ("十三覃 · 上", "下平十三覃", "上", [
             (duo(palace, w_temple_pavilion), "宫阙座龛 · 水北天南",
              duo(w_cloud_rise, w_four_sages), "蜃楼蚁郡 · 伟论高谈"),
