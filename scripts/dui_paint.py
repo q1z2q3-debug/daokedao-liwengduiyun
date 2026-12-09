@@ -8637,6 +8637,31 @@ def lessons():
              duo(moon_water, incense_burner), "月牖 · 篆烟"),
         ]),
 
+        53: ("三肴 · 上", "下平三肴", "上", [
+            (duo(bell, drum), "晨钟 · 暮鼓",
+             duo(dish if False else porridge_pot, melon_fruit), "野馔 · 山肴"),
+            (duo(songbird, magpie_nest), "雉乳 · 鹊巢",
+             duo(tiger, hound), "猛虎 · 神獒"),
+            (duo(w_moon_stars, w_frost_waves), "疏星荇叶 · 皓月松梢",
+             duo(w_face_heart_friend, sword_sabre), "胶漆之交 · 刎颈之交"),
+        ]),
+        54: ("三肴 · 中", "下平三肴", "中", [
+            (duo(song_stage, dance_hall), "歌 · 舞",
+             duo(w_ink_paper, w_stitch_paint), "焉乌亥豕 · 獭髓鸾胶"),
+            (duo(pup_lamb, w_birds_pair), "一气 · 同胞",
+             duo(padded_jacket, hat_robe), "布被 · 绨袍"),
+            (duo(w_visit, temple_gate), "花径客访 · 柴扉僧敲",
+             duo(rain_sky, w_frost_waves), "夜雨柰 · 秋风茅"),
+        ]),
+        55: ("三肴 · 下", "下平三肴", "下", [
+            (duo(stone_chime, w_bell_maid), "玉磬 · 金铙",
+             duo(w_bamboo_chrys, w_dragon_long), "竹林梅岭 · 起凤腾蛟"),
+            (duo(curtain_pillow, hat_robe), "鲛绡帐 · 兽锦袍",
+             duo(wutong_citrus, spring_grass), "扬州橘柚 · 荆土菁茅"),
+            (duo(ant_line, stele), "渡蚁作桥 · 断蛇埋地",
+             duo(cricket, w_visit), "蛩响阶前 · 鸡声窗外"),
+        ]),
+
         44: ("十五删 · 上", "上平十五删", "上", [
             (duo(soft_grass, thorn_weed), "露草 · 霜菅",
              duo(jade_bi, gold_ring), "奉璧 · 探镮"),
