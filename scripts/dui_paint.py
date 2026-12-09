@@ -8579,6 +8579,39 @@ def lessons():
              duo(boatman, cart), "双仙同舟 · 连璧同车"),
         ]),
 
+        46: ("一先 · 上", "下平一先", "上", [
+            (duo(sun_clear, rain_sky), "晴对雨 · 地对天",
+             duo(mountain_layers, spring_grass), "山川 · 草木"),
+            (duo(jiaying_ding, wucheng_xian), "郏鄏鼎 · 武城弦",
+             duo(w_bend_willow, lotus), "金城柳 · 玉井莲"),
+            (duo(blossom_willow, moon_water), "春朝风景 · 秋夜月华",
+             duo(dew_blossom, mist_tree), "蔷薇香露 · 杨柳残烟"),
+        ]),
+        47: ("一先 · 中", "下平一先", "中", [
+            (duo(yuan_hong, powder_rouge), "前后相序 · 众丑孤妍",
+             duo(warbler_reeds, butterfly_pairs), "莺簧 · 蝶板"),
+            (duo(stone_chime, bamboo_book), "击石磬 · 观韦编",
+             duo(willow_pond, lotus_fish), "春园花柳 · 秋沼芰荷"),
+            (duo(fan, sleep_scholar), "白羽闲客 · 乌纱醉翁",
+             duo(wine_flag, fish_boat), "沽酒筛 · 卖鱼船"),
+        ]),
+        48: ("一先 · 下", "下平一先", "下", [
+            (duo(hexagram, water_clock), "离坎震乾 · 一日千年",
+             duo(sun_peak, w_mount_river), "尧天舜日 · 蜀水秦川"),
+            (duo(suwu_staff, zhengqian_felt), "苏武节 · 郑虔毡",
+             duo(halberd_sun, tube_sky), "挥戈退日 · 持管窥天"),
+            (duo(blossom, moon_allnight), "寒食花 · 中秋月",
+             duo(pillow_dream, gourd_world), "枕中之客 · 壶中之仙"),
+        ]),
+        49: ("一先 · 末", "下平一先", "末", [
+            (duo(w_ink_paper, army_camp), "临仿 · 讨逆平蛮",
+             duo(armor, bun_mist), "忠肝义胆 · 雾鬓云鬟"),
+            (duo(stele, mountain_steep), "埋笔冢 · 烂柯山",
+             duo(w_dragon_long, geese_flock), "龙潜得跃 · 鸟倦知还"),
+            (duo(w_birds_pair, qi_bamboo), "鹦鹉绿 · 鹧鸪斑",
+             duo(boat_wave, w_snow_thaw), "赤壁夜游 · 蓝关雪拥"),
+        ]),
+
         44: ("十五删 · 上", "上平十五删", "上", [
             (duo(soft_grass, thorn_weed), "露草 · 霜菅",
              duo(jade_bi, gold_ring), "奉璧 · 探镮"),
