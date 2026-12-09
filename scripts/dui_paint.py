@@ -8512,6 +8512,31 @@ def lessons():
              duo(library_pavilion, mountain_steep), "诗书 · 绝域"),
         ]),
 
+        36: ("十二文 · 上", "上平十二文", "上", [
+            (duo(red_door, palace), "家 · 国",
+             duo(sword, scroll), "武 · 文"),
+            (duo(w_four_sages, army_camp), "四辅 · 三军",
+             duo(library_pavilion, w_four_books), "九经 · 三史"),
+            (duo(chrys, blossom), "菊馥 · 兰芬",
+             duo(ape, goose_flock), "巫峡猿啸 · 衡峰雁飞"),
+        ]),
+        37: ("十二文 · 中", "上平十二文", "中", [
+            (duo(bow, scroll), "偃武 · 修文",
+             duo(cart, crane), "羊车 · 鹤驾"),
+            (duo(sun_peak, w_dawn_dusk), "朝旭 · 晚曛",
+             duo(flowers, bamboo), "花艳 · 竹文"),
+            (duo(curtain_pillow, wine_house), "道韫解围 · 文君沽酒",
+             duo(blossom, spring_grass), "梅似雪 · 稼如云"),
+        ]),
+        38: ("十二文 · 下", "上平十二文", "下", [
+            (duo(mountain_steep, stream), "山明 · 水秀",
+             duo(w_four_books, scroll), "五典 · 三坟"),
+            (duo(w_ink_paper, scroll), "李杜 · 机云",
+             duo(bird, goose_flock), "鸠唤妇 · 雁呼群"),
+            (duo(lambda d, b: tea_wine(d, b, wine=True), scroll), "周仆射酒量 · 鲍参军诗才",
+             duo(phoenix, tiger), "凤为禽长 · 虎为兽尊"),
+        ]),
+
     }
 
 
