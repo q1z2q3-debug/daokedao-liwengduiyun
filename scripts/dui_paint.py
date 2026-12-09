@@ -8487,6 +8487,31 @@ def lessons():
              duo(ant_line, goose_flock), "蚁闹 · 鸿哀"),
         ]),
 
+        33: ("十一真 · 上", "上平十一真", "上", [
+            (duo(xiezhi, qilin_s), "獬豸 · 麒麟",
+             duo(hound, goose_letter), "韩卢 · 苏雁"),
+            (duo(w_plant_orange_send_plum, pine), "陆橘 · 庄椿",
+             duo(cicada, songbird), "蝉鸣 · 莺啭"),
+            (duo(flame, stream), "野烧 · 溪流",
+             duo(lambda d, b: tea_wine(d, b, wine=True), coins), "酒德 · 钱神"),
+        ]),
+        34: ("十一真 · 中", "上平十一真", "中", [
+            (duo(hat, seal_ribbon), "弹冠 · 结绶",
+             duo(sun_clear, spring_grass), "白日 · 青春"),
+            (duo(peacock, qilin_s), "金翡翠 · 玉麒麟",
+             duo(willow_pond, path_flowers), "柳塘 · 花径"),
+            (duo(straw_sandal, hat), "谢屐 · 陶巾",
+             duo(pine_bamboo, blossom_willow), "松筠 · 花柳"),
+        ]),
+        35: ("十一真 · 下", "上平十一真", "下", [
+            (duo(incense_burner, flame), "香 · 火",
+             duo(sun_peak, bridge), "日观 · 天津"),
+            (duo(lamp, scroll), "禅心 · 道眼",
+             duo(gorge_water, ice_floes), "三峡水 · 一溪冰"),
+            (duo(palace, scroll), "画阁 · 书绅",
+             duo(library_pavilion, mountain_steep), "诗书 · 绝域"),
+        ]),
+
     }
 
 
