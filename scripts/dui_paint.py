@@ -8687,6 +8687,39 @@ def lessons():
              duo(w_wine_tea_named, w_wine_pot_tea_stove), "雀舌 · 羊羔"),
         ]),
 
+        67: ("七阳 · 上", "下平七阳", "上", [
+            (duo(high_tower, lotus_fish), "台阁 · 沼塘",
+             duo(traveler, w_scholar_monk), "游人 · 隐士"),
+            (duo(lips, w_wine_tea_named), "三寸舌九回肠 · 玉液琼浆",
+             duo(w_ice_moon, incense_burner), "照胆镜 · 返魂香"),
+            (duo(w_qin_sword, bamboo_book), "青萍剑 · 黄卷",
+             duo(hexagram, w_four_books), "元亨利贞 · 仁义礼智"),
+        ]),
+        68: ("七阳 · 中", "下平七阳", "中", [
+            (duo(w_red_purple, w_dawn_dusk), "红白绿黄 · 昼永更长",
+             duo(w_dragon_long, w_courier_boat), "龙飞凤舞 · 锦缆牙樯"),
+            (duo(w_wasp_butterfly, w_birds_pair), "云弁使 · 雪衣娘",
+             duo(w_history_brush, w_bili_pipa), "徙鳄 · 求凰"),
+            (duo(w_scholar_monk, stream_curves), "落帽 · 流觞",
+             duo(w_temple_tower, w_temple_pavilion), "僧占名山 · 客栖胜地"),
+        ]),
+        69: ("七阳 · 下", "下平七阳", "下", [
+            (duo(w_new_old, girl_swing), "衰壮弱强 · 艳饰新妆",
+             duo(seal_ribbon, w_square_rule), "御龙司马 · 破竹穿杨"),
+            (duo(w_four_books, mountain_layers), "读班马 · 水色山光",
+             duo(w_chess_paint, pillow_dream), "仙棋绿橘 · 客枕黄粱"),
+            (duo(w_ink_paper, blossom), "池草入诗 · 海棠无香",
+             duo(hall_wind, w_wutong_apricot), "画堂帘影 · 金井辘轳"),
+        ]),
+        70: ("七阳 · 末", "下平七阳", "末", [
+            (duo(w_four_sages, w_dawn_dusk), "臣子帝王 · 日月风霜",
+             duo(w_temple_tower, w_cloud_rise), "乌台紫府 · 雪牖云房"),
+            (duo(hut_tower, gate), "香山社昼锦堂 · 茅屋岩廊",
+             duo(w_herb_bath, w_wutong_apricot), "椒壁 · 杏梁"),
+            (duo(w_scholar_monk, w_autumn_window), "东壁分光 · 北窗高卧",
+             duo(girl_swing, w_lotus_willow), "青镜探春 · 碧筒醉夏"),
+        ]),
+
         63: ("六麻 · 上", "下平六麻", "上", [
             (duo(stream_curves, w_wine_tea_named), "清浊 · 美嘉",
              duo(w_willow_bloom, gate), "花须柳眼 · 屋角檐牙"),
