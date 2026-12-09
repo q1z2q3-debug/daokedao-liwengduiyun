@@ -8321,6 +8321,31 @@ def lessons():
             (duo(palace, lambda d, b: w_temple_pavilion(d, b)), "金屋 · 玉楼",
              duo(brush, bamboo), "题柱笔 · 负囊词"),
         ]),
+        13: ("五微 · 上", "上平五微", "上", [
+            (duo(scroll, goose_letter), "鱼书 · 雁字",
+             duo(hut_fence, path_flowers), "草舍 · 柴扉"),
+            (duo(two_pheasants, lambda d, b: sun(d, b, "rise")), "雉朝飞 · 鸡晓唱",
+             duo(fading_flower, grass), "红瘦 · 绿肥"),
+            (duo(flame, armor), "赤壁捷 · 白登危",
+             duo(w_water_curtain_moon, w_pine_cypress), "瀑泉 · 老柏"),
+        ]),
+        14: ("五微 · 中", "上平五微", "中", [
+            (duo(ge, armor), "戈 · 甲",
+             duo(army_camp, flag), "幄 · 帏"),
+            (duo(waves, mountain_steep), "荡荡 · 巍巍",
+             duo(angler, melon_fruit), "严滩 · 邵圃"),
+            (duo(chrys, grass), "靖菊 · 夷薇",
+             duo(hound, rabbit), "狡兔 · 走狗"),
+        ]),
+        15: ("五微 · 下", "上平五微", "下", [
+            (duo(alley, cliff_moon), "乌衣巷 · 燕子矶",
+             duo(bamboo_window, pagoda), "鸡窗 · 雁塔"),
+            (duo(hat_robe, guan_robe), "祭服 · 朝衣",
+             duo(peach_branch, olive_grape), "蟠桃 · 岭荔"),
+            (duo(traveler, gate), "久别 · 初归",
+             duo(jade_bi, wine_house), "亚父玉斗 · 谪仙酒市"),
+        ]),
+
     }
 
 
