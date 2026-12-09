@@ -949,7 +949,7 @@ def build(no, title, yun, seg, bands, out):
     # 题款
     d.line([(120, 1596), (W - 120, 1596)], fill=(190, 182, 162, 160), width=1)
     d.text((120, 1616), "润泽说 道可道之笠翁对韵", font=f2, fill=INK2 + (235,))
-    d.text((120, 1652), "一韵三段，一段一课；左为上句，右为下句，中缝即「对」。", font=f3, fill=(140, 132, 116, 220))
+    d.text((120, 1652), "一韵数段，一段一课；左为上句，右为下句，中缝即「对」。", font=f3, fill=(140, 132, 116, 220))
     cn = "〇一二三四五六七八九"
     lab = "".join(cn[int(c)] for c in f"{no:03d}")
     d.text((W - 260, 1652), f"第{lab}课", font=f3, fill=INK2 + (220,))
@@ -8241,6 +8241,14 @@ def lessons():
             (duo(stars_east, bow), "星似箭 · 月如弓",
              duo(traveler, lambda d, b: horse(d, b)), "驿旅客 · 马行踪"),
         ]),
+        3: ("一东 · 下", "上平一东", "下", [
+            (duo(mountain_steep, waves), "山 · 海",
+             duo(palace, flowers), "四岳三公 · 宫花"),
+            (duo(lambda d, b: birds_far(d, b, "goose", 5, 0.3), palace), "塞雁 · 清暑殿",
+             duo(moon_tower, lambda d, b: w_red_purple(d, b)), "广寒宫 · 题红"),
+            (duo(butterfly, bear), "梦蝶 · 飞熊",
+             duo(crane, phoenix), "鹤舞 · 凤翔"),
+        ]),
         4: ("二冬 · 上", "上平二冬", "上", [
             (duo(lambda d, b: sun(d, b, "rise"), lambda d, b: sun(d, b, "noon")), "晨 · 午",
              duo(fan, snow_door), "夏 · 冬"),
@@ -8264,6 +8272,30 @@ def lessons():
              duo(traveler, bridge), "边关过客"),
             (duo(gate, mountain_steep), "内苑 · 边关",
              duo(drum, sword), "灭项 · 殛凶"),
+        ]),
+        7: ("三江 · 上", "上平三江", "上", [
+            (duo(gorge_water, bridge), "大海 · 长江",
+             duo(lambda d, b: tea_wine(d, b, wine=True), lambda d, b: ivory_chopsticks(d, b, cup=True)), "金盘 · 玉盏"),
+            (duo(red_door, book_window), "朱漆槛 · 碧纱窗",
+             duo(flute, qin), "舞调 · 歌腔"),
+            (duo(phoenix, tower), "跨凤登台",
+             duo(sword, lambda d, b: horse(d, b)), "斩蛇 · 天子"),
+        ]),
+        8: ("三江 · 下", "上平三江", "下", [
+            (duo(brush, inkstone), "停针 · 搁笔",
+             duo(crescent, stars_east), "灯闪闪 · 月幢幢"),
+            (duo(lambda d, b: horse(d, b), fish_boat), "揽辔 · 飞艭",
+             duo(lambda d, b: w_dog_cow(d, b), willow), "柳堤骏马 · 花院村尨"),
+            (duo(w_ink_paper, bookmark), "诗写丹枫",
+             duo(bamboo, waves), "泪弹斑竹 · 湡江"),
+        ]),
+        9: ("四支 · 上", "上平四支", "上", [
+            (duo(waves, inkstone), "泉 · 石",
+             duo(flute, qin), "吹竹 · 弹丝"),
+            (duo(lambda d, b: w_temple_pavilion(d, b), bridge), "山亭 · 水榭",
+             duo(bird, lambda d, b: feeding_bird(d, b, True)), "鹦鹉 · 鸬鹚"),
+            (duo(brush, w_ink_paper), "五色笔 · 泼墨",
+             duo(lambda d, b: horse(d, b), scroll), "韩干画 · 李陵诗"),
         ]),
     }
 
