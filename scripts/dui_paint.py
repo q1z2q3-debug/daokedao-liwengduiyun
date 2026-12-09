@@ -8462,6 +8462,31 @@ def lessons():
              duo(w_book_case_stove, boatman), "马融帐 · 羊侃水斋"),
         ]),
 
+        30: ("十灰 · 上", "上平十灰", "上", [
+            (duo(soft_grass, moss_step), "碧草 · 苍苔",
+             duo(bookmark, brush_rack), "书签 · 笔架"),
+            (duo(lambda d, b: merge2(sun_peak, crescent)(d, b), star_north), "两曜 · 三台",
+             duo(palace, w_mount_river), "阆苑 · 蓬莱"),
+            (duo(hall_wind, moon_tower), "薰风殿阁 · 皓月楼台",
+             duo(lambda d, b: horse(d, b), ant_line), "却马 · 吞蝗"),
+        ]),
+        31: ("十灰 · 中", "上平十灰", "中", [
+            (duo(stream, waves), "沙 · 水",
+             duo(flame, dust_pot), "火 · 灰"),
+            (duo(snow_door, thunder_cloud), "雨雪 · 风雷",
+             duo(library_pavilion, scroll), "书淫 · 传癖"),
+            (duo(gorge_water, mountain_steep), "水浒 · 岩隈",
+             duo(crabapple_rain, chrys_frost), "春棠 · 秋菊"),
+        ]),
+        32: ("十灰 · 下", "上平十灰", "下", [
+            (duo(lambda d, b: ivory_chopsticks(d, b, cup=True), lambda d, b: w_bamboo_leaf_cup(d, b)), "象箸 · 犀杯",
+             duo(flowers, willow), "宫花 · 御柳"),
+            (duo(deep_pavilion, high_tower), "峻阁 · 高台",
+             duo(bud, grass_root), "花蓓蕾 · 草根荄"),
+            (duo(moss_step, snail_wall), "剔藓 · 剜苔",
+             duo(ant_line, goose_flock), "蚁闹 · 鸿哀"),
+        ]),
+
     }
 
 
