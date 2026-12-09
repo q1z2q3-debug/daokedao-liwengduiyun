@@ -8371,6 +8371,39 @@ def lessons():
              duo(boatman, waves), "五湖烟景"),
         ]),
 
+        19: ("七虞 · 上", "上平七虞", "上", [
+            (duo(lambda d, b: birds_far(d, b, "bird", 3, 0.3), lambda d, b: wine_house(d, b)), "布谷 · 提壶",
+             duo(brush, fan), "毛椎 · 羽扇"),
+            (duo(palace, gate), "天阙 · 皇都",
+             duo(butterfly, bird), "谢蝴蝶 · 郑鹧鸪"),
+            (duo(blossom, bamboo), "花肥 · 竹瘦",
+             duo(qin, wine_flag), "月下听琴 · 杏花沽酒"),
+        ]),
+        20: ("七虞 · 中", "上平七虞", "中", [
+            (duo(silk_reel, tea_wine), "罗绮 · 茗蔬",
+             duo(pine, lambda d, b: pine(d, b)), "柏秀 · 松枯"),
+            (duo(jade_bi, dragon_pearl), "返璧 · 还珠",
+             duo(waves, boatman), "云梦 · 洞庭"),
+            (duo(lamp, ice_floes), "玉烛 · 冰壶",
+             duo(hat_robe, ivory_comb), "苍头带 · 绿鬓梳"),
+        ]),
+        21: ("七虞 · 下", "上平七虞", "下", [
+            (duo(tea_wine, guest_bed), "宾主 · 升堂入室",
+             duo(qin, go_board), "鼓瑟 · 投壶"),
+            (duo(inkstone, dragon_pearl), "砚合璧 · 颂联珠",
+             duo(w_wine_pot_tea_stove, wine_house), "提饔 · 当垆"),
+            (duo(lambda d, b: sun(d, b, "set"), cloud), "红日尽 · 白云孤",
+             duo(w_book_case_stove, w_temple_pavilion), "二酉藏书 · 三吴"),
+        ]),
+        22: ("七虞 · 末", "上平七虞", "末", [
+            (duo(mountain_layers, waves), "北岳 · 西湖",
+             duo(leek, w_herb_bath), "苣笋 · 菖蒲"),
+            (duo(blossom, bamboo), "梅花数 · 竹叶符",
+             duo(w_ink_paper, go_board), "两都赋 · 八阵图"),
+            (duo(blossom, lambda d, b: pine(d, b)), "紫荆茂 · 青柏枯",
+             duo(sheep, lambda d, b: horse(d, b)), "羝乳 · 马角"),
+        ]),
+
     }
 
 
